@@ -1,0 +1,602 @@
+[
+  {
+    "market_id": "252294",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 14849
+  },
+  {
+    "market_id": "240613",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 10513
+  },
+  {
+    "market_id": "248596",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 4297
+  },
+  {
+    "market_id": "240382",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 3523
+  },
+  {
+    "market_id": "248890",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 3368
+  },
+  {
+    "market_id": "251581",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 3351
+  },
+  {
+    "market_id": "252298",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 3234
+  },
+  {
+    "market_id": "240380",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 2685
+  },
+  {
+    "market_id": "249274",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 2376
+  },
+  {
+    "market_id": "247266",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 1735
+  },
+  {
+    "market_id": "251310",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 1325
+  },
+  {
+    "market_id": "251254",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 1269
+  },
+  {
+    "market_id": "251595",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 1176
+  },
+  {
+    "market_id": "252626",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 1121
+  },
+  {
+    "market_id": "240379",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 1072
+  },
+  {
+    "market_id": "251457",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 1020
+  },
+  {
+    "market_id": "252627",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 868
+  },
+  {
+    "market_id": "248977",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 786
+  },
+  {
+    "market_id": "252598",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 784
+  },
+  {
+    "market_id": "251775",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 734
+  },
+  {
+    "market_id": "251892",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 725
+  },
+  {
+    "market_id": "251807",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 702
+  },
+  {
+    "market_id": "248836",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 685
+  },
+  {
+    "market_id": "251465",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 683
+  },
+  {
+    "market_id": "252051",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 634
+  },
+  {
+    "market_id": "251570",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 629
+  },
+  {
+    "market_id": "252511",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 623
+  },
+  {
+    "market_id": "251932",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 619
+  },
+  {
+    "market_id": "252551",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 595
+  },
+  {
+    "market_id": "251129",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 562
+  },
+  {
+    "market_id": "252135",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 557
+  },
+  {
+    "market_id": "251795",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 556
+  },
+  {
+    "market_id": "246667",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 551
+  },
+  {
+    "market_id": "251855",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 548
+  },
+  {
+    "market_id": "251884",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 529
+  },
+  {
+    "market_id": "252194",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 503
+  },
+  {
+    "market_id": "252534",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 495
+  },
+  {
+    "market_id": "248877",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 490
+  },
+  {
+    "market_id": "252140",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 486
+  },
+  {
+    "market_id": "251619",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 483
+  },
+  {
+    "market_id": "249037",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 469
+  },
+  {
+    "market_id": "251918",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 449
+  },
+  {
+    "market_id": "251574",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 441
+  },
+  {
+    "market_id": "251971",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 439
+  },
+  {
+    "market_id": "251042",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 439
+  },
+  {
+    "market_id": "251882",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 420
+  },
+  {
+    "market_id": "251264",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 409
+  },
+  {
+    "market_id": "251597",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 394
+  },
+  {
+    "market_id": "251966",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 394
+  },
+  {
+    "market_id": "249131",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 387
+  },
+  {
+    "market_id": "240381",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 378
+  },
+  {
+    "market_id": "250704",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 365
+  },
+  {
+    "market_id": "251473",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 360
+  },
+  {
+    "market_id": "249185",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 357
+  },
+  {
+    "market_id": "249487",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 353
+  },
+  {
+    "market_id": "252172",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 352
+  },
+  {
+    "market_id": "252582",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 352
+  },
+  {
+    "market_id": "248566",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 343
+  },
+  {
+    "market_id": "248311",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 338
+  },
+  {
+    "market_id": "251996",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 333
+  },
+  {
+    "market_id": "252588",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 328
+  },
+  {
+    "market_id": "249700",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 324
+  },
+  {
+    "market_id": "249574",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 323
+  },
+  {
+    "market_id": "250328",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 322
+  },
+  {
+    "market_id": "252001",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 322
+  },
+  {
+    "market_id": "251450",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 317
+  },
+  {
+    "market_id": "250482",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 315
+  },
+  {
+    "market_id": "251248",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 311
+  },
+  {
+    "market_id": "248565",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 311
+  },
+  {
+    "market_id": "251753",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 298
+  },
+  {
+    "market_id": "251685",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 295
+  },
+  {
+    "market_id": "251369",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 293
+  },
+  {
+    "market_id": "252088",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 293
+  },
+  {
+    "market_id": "252421",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 290
+  },
+  {
+    "market_id": "251470",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 290
+  },
+  {
+    "market_id": "251895",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 287
+  },
+  {
+    "market_id": "252482",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 287
+  },
+  {
+    "market_id": "251213",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 287
+  },
+  {
+    "market_id": "249497",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 277
+  },
+  {
+    "market_id": "252124",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 264
+  },
+  {
+    "market_id": "251260",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 263
+  },
+  {
+    "market_id": "252251",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 257
+  },
+  {
+    "market_id": "248849",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 251
+  },
+  {
+    "market_id": "252596",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 234
+  },
+  {
+    "market_id": "251449",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 225
+  },
+  {
+    "market_id": "251573",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 223
+  },
+  {
+    "market_id": "252120",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 222
+  },
+  {
+    "market_id": "248365",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 222
+  },
+  {
+    "market_id": "251913",
+    "outcome": 0,
+    "n_steps": 100,
+    "trades": 220
+  },
+  {
+    "market_id": "249498",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 217
+  },
+  {
+    "market_id": "252226",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 216
+  },
+  {
+    "market_id": "251824",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 215
+  },
+  {
+    "market_id": "252332",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 209
+  },
+  {
+    "market_id": "252663",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 209
+  },
+  {
+    "market_id": "240383",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 207
+  },
+  {
+    "market_id": "249271",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 206
+  },
+  {
+    "market_id": "251995",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 190
+  },
+  {
+    "market_id": "252632",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 186
+  },
+  {
+    "market_id": "248316",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 185
+  },
+  {
+    "market_id": "249412",
+    "outcome": 1,
+    "n_steps": 100,
+    "trades": 184
+  }
+]

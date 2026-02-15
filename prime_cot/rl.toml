@@ -1,0 +1,13 @@
+model = "Qwen/Qwen3-4B-Instruct-2507"
+max_steps = 100
+
+batch_size = 64
+rollouts_per_example = 8
+
+[sampling]
+max_tokens = 8  # Even shorter - just need one word
+temperature = 0.8
+
+[[env]]
+id = "sohailm/polymarket-trader"
+args = { max_examples = 100, seed = 42, split = "train" }
